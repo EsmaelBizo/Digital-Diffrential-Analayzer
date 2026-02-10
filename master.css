@@ -1,0 +1,59 @@
+body {
+    background-color: #662249;
+    color: #fadedc;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+body, input, textarea, select, button {
+    font-family: 'Almarai', sans-serif;
+    line-height: 1.6;
+    font-size: 18px;
+}
+p {
+    font-size: 22px;
+}
+input:focus {
+    outline: none;
+}
+.slop {
+    width: fit-content;
+    margin: auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+    max-width: 680px;
+}
+.slop input {
+    width: 100px;
+    height: 50px;
+    text-align: center;
+    background-color: #fadedc;
+    border: none;
+    border-radius: 20px;
+}
+.slop button {
+    padding: 10px 0;
+    margin-bottom: 20px;
+    width: 220px;
+    cursor: pointer;
+    background-color: #A34054;
+    color: #fadedc;
+    border: none;
+    border-radius: 20px;
+}
+.slop button:hover {
+    background-color: #9c3c4f;
+}
+.result {
+    width: fit-content;
+    margin: auto;
+    background-color: #fadedc;
+    border-radius: 20px;
+    transition: 0.3s;
+}
